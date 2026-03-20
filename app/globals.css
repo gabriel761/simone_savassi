@@ -3,24 +3,47 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /* Brand Colors */
+  --color-dark-green: #014838;
+  --color-dark-green-2: #014738;
+  --color-ash-brown: #725e54;
+  --color-white-brand: #fefefe;
+  --color-sage-bg: #d6ddd4;
+  --color-green-text-70: rgba(1, 71, 56, 0.7);
+  --color-green-overlay: rgba(1, 72, 56, 0.2);
+  --color-border-navbar: rgba(25, 39, 16, 0.16);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Brand theme tokens */
+  --color-dark-green: var(--color-dark-green);
+  --color-dark-green-2: var(--color-dark-green-2);
+  --color-ash-brown: var(--color-ash-brown);
+  --color-white-brand: var(--color-white-brand);
+  --color-sage-bg: var(--color-sage-bg);
+  --color-green-text-70: var(--color-green-text-70);
+  --color-green-overlay: var(--color-green-overlay);
+  --color-border-navbar: var(--color-border-navbar);
+
+  /* Custom fonts via CSS variables set by next/font */
+  --font-league-spartan: var(--font-league-spartan);
+  --font-gayathri: var(--font-gayathri);
+  --font-poppins: var(--font-poppins);
+  --font-cinzel: var(--font-cinzel);
+  --font-didact-gothic: var(--font-didact-gothic);
+  --font-domine: var(--font-domine);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
 }
